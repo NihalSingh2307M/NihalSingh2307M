@@ -8,6 +8,15 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nihal2309m)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rexcode907@gmail.com)
 
+<p>
+<a href="#-about-me">About</a> •
+<a href="#-featured-work">Projects</a> •
+<a href="#-digital-identity--open-source">Open Source</a> •
+<a href="#-tech-stack">Stack</a> •
+<a href="#-github-activity">Activity</a> •
+<a href="#-lets-connect">Connect</a>
+</p>
+
 </div>
 
 ## 👨‍💻 About Me
@@ -21,27 +30,60 @@ const nihal = {
 };
 ```
 
+| 🔭 Building | 🤝 Contributing | 🌱 Practising |
+|:---:|:---:|:---:|
+| Animated, product-grade web interfaces | Verifiable credential tooling | Data structures and algorithms |
+
 ## 🚀 Featured Work
 
 ### 🛍️ [Forever — Fashion E-Commerce](https://github.com/NihalSingh2307M/E-Commerce)
 
-A full-stack store with AI-powered semantic search, an LLM shopping assistant, Stripe payments and cinematic GSAP animations.
-
-`React 19` `Tailwind 4` `GSAP` `Express 5` `MongoDB` `Stripe` `Groq` `Vector Search`
+A full-stack fashion store where shoppers can search by meaning, not just keywords, and ask a chatbot for help.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel)](https://forever-frontend.vercel.app)
 
+- 🔍 **Semantic search** using local text embeddings and a vector database
+- 🤖 **Shopping assistant** powered by an LLM through Groq
+- 💳 **Payments** through Stripe, with JWT-based authentication
+- ✨ **Motion design** with GSAP scroll effects
+
+<details>
+<summary><b>🏗️ View architecture</b></summary>
+
+```mermaid
+flowchart LR
+  UI[React + Vite] --> API[Express API]
+  API --> DB[(MongoDB)]
+  API --> VDB[(Endee Vector DB)]
+  API --> LLM[Groq LLM]
+  API --> PAY[Stripe]
+  API --> CDN[Cloudinary]
+```
+
+</details>
+
 ### 🌐 [Technocrat Blues Website](https://github.com/technocratblues/technocratblues)
 
-Company website revamp with scroll-driven motion, reusable animated sections and a redesigned contact experience.
-
-`React` `Vite` `Tailwind CSS` `GSAP`
+A company website revamp built around smooth, scroll-driven storytelling.
 
 [![Pull Request](https://img.shields.io/badge/Merged_PR-%239-8957e5?style=flat-square&logo=github)](https://github.com/technocratblues/technocratblues/pull/9)
 
+- 🧭 **Single-page navigation** with hash-based scrolling
+- 🎞️ **GSAP animations** on capability cards and an animated stats strip
+- 🎨 **Design system** built CSS-first with Tailwind v4
+- 🪟 **Glassmorphism navbar** that hides and reveals on scroll
+
 ## 🔐 Digital Identity & Open Source
 
-Exploring standards-based credentials (OpenID4VCI, W3C VC) through the Inji stack.
+Working with standards-based credentials (OpenID4VCI, W3C VC) across the Inji stack.
+
+```mermaid
+flowchart LR
+  I[Inji Certify<br/>issues] --> W[Inji Web + Mimoto<br/>holds]
+  I --> Q[PixelPass<br/>QR encoding]
+  W --> V[Inji Verify<br/>verifies]
+  Q --> V
+```
 
 | Repository | What it does | Stack |
 |---|---|---|
@@ -49,6 +91,22 @@ Exploring standards-based credentials (OpenID4VCI, W3C VC) through the Inji stac
 | [**mimoto**](https://github.com/NihalSingh2307M/mimoto) | Backend service for Inji Mobile and Inji Web | Java, PostgreSQL |
 | [**inji-web**](https://github.com/NihalSingh2307M/inji-web) | Web wallet to download, manage and share credentials | React |
 | [**pixelpass**](https://github.com/NihalSingh2307M/pixelpass) | Encodes credentials into QR codes and decodes them | JavaScript, Kotlin |
+
+<details>
+<summary><b>🔬 What I've been digging into</b></summary>
+
+<br>
+
+- Claim 169 QR specification support in PixelPass, including compression detection and Jest tests
+- End-to-end credential issuance and QR verification with Docker Compose
+
+</details>
+
+## 🧩 How I Build
+
+- **Reusable over repeated:** animation logic lives in hooks, and components stay presentational.
+- **Configuration over hardcoding:** values that change between environments stay out of the code.
+- **Clean structure:** SOLID principles, so features can grow without rewrites.
 
 ## 🧠 Problem Solving
 
@@ -89,13 +147,24 @@ Exploring standards-based credentials (OpenID4VCI, W3C VC) through the Inji stac
 
 <img src="https://streak-stats.demolab.com/?user=NihalSingh2307M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
+<!-- The snake images live on the output branch, which only exists after
+     the snake workflow has run successfully at least once. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NihalSingh2307M/NihalSingh2307M/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/NihalSingh2307M/NihalSingh2307M/output/snake.svg" width="100%" alt="Contribution snake" />
+</picture>
+
 </div>
 
----
+## 🤝 Let's Connect
 
 <div align="center">
 
 **Open to collaborating on interactive web experiences and open-source identity tooling.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihal-singh-77b67a3a1/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nihal2309m)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rexcode907@gmail.com)
 
 ![Visitors](https://komarev.com/ghpvc/?username=NihalSingh2307M&style=flat-square&color=2c5364&label=Profile+views)
 
