@@ -35,7 +35,7 @@ const nihal = {
 
 A full-stack fashion store where shoppers can search by meaning, not just keywords, and ask a chatbot for help.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel)](https://forever-frontend.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel)](https://e-commerce-nihal.vercel.app/)
 
 - 🔍 **Semantic search** using local text embeddings and a vector database
 - 🤖 **Shopping assistant** powered by an LLM through Groq
