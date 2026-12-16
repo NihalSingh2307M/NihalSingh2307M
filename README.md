@@ -84,12 +84,10 @@ Exploring standards-based credentials (OpenID4VCI, W3C VC) through the Inji stac
      occasionally fail to load. Self-host them if that happens often. -->
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NihalSingh2307M&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NihalSingh2307M&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NihalSingh2307M&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=NihalSingh2307M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NihalSingh2307M&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
+<img src="https://streak-stats.demolab.com/?user=NihalSingh2307M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 </div>
 
@@ -99,7 +97,7 @@ Exploring standards-based credentials (OpenID4VCI, W3C VC) through the Inji stac
 
 **Open to collaborating on interactive web experiences and open-source identity tooling.**
 
-![Visitors](https://visitcount.itsvg.in/api?id=NihalSingh2307M&icon=0&color=0)
+![Visitors](https://komarev.com/ghpvc/?username=NihalSingh2307M&style=flat-square&color=2c5364&label=Profile+views)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
