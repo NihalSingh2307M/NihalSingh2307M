@@ -13,8 +13,7 @@
 <a href="#-featured-work">Projects</a> •
 <a href="#-digital-identity--open-source">Open Source</a> •
 <a href="#-tech-stack">Stack</a> •
-<a href="#-github-activity">Activity</a> •
-<a href="#-lets-connect">Connect</a>
+<a href="#-github-activity">Activity</a>
 </p>
 
 </div>
@@ -29,10 +28,6 @@ const nihal = {
   sharpening: "Data Structures & Algorithms",
 };
 ```
-
-| 🔭 Building | 🤝 Contributing | 🌱 Practising |
-|:---:|:---:|:---:|
-| Animated, product-grade web interfaces | Verifiable credential tooling | Data structures and algorithms |
 
 ## 🚀 Featured Work
 
@@ -147,27 +142,16 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com/?user=NihalSingh2307M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-<!-- The snake images live on the output branch, which only exists after
-     the snake workflow has run successfully at least once. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NihalSingh2307M/NihalSingh2307M/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/NihalSingh2307M/NihalSingh2307M/output/snake.svg" width="100%" alt="Contribution snake" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NihalSingh2307M&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Trend" width="100%" alt="Contribution trend graph" />
 
 </div>
 
-## 🤝 Let's Connect
+## ✍️ Random Dev Quote
 
 <div align="center">
 
-**Open to collaborating on interactive web experiences and open-source identity tooling.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihal-singh-77b67a3a1/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nihal2309m)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rexcode907@gmail.com)
-
-![Visitors](https://komarev.com/ghpvc/?username=NihalSingh2307M&style=flat-square&color=2c5364&label=Profile+views)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
