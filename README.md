@@ -142,7 +142,7 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com/?user=NihalSingh2307M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NihalSingh2307M&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Trend" width="100%" alt="Contribution trend graph" />
+<img src="./assets/contribution-trend.svg" width="100%" alt="Contribution trend for the last 30 days" />
 
 </div>
 
